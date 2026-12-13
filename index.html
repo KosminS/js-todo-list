@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <title>Мої завдання</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Мої завдання</h1>
+
+    <div class="input-group">
+      <input type="text" id="taskInput" placeholder="Введіть нове завдання..." />
+      <button id="addBtn">Додати</button>
+      <button id="clearAllBtn">Очистити список</button>
+    </div>
+
+    <p id="errorMessage" class="error"></p>
+
+    <div class="counters">
+      <span>Усього: <b id="totalCount">0</b></span> |
+      <span>Виконано: <b id="completedCount">0</b></span> |
+      <span>Невиконано: <b id="uncompletedCount">0</b></span>
+    </div>
+
+    <p id="emptyMessage" class="empty">Список завдань порожній</p>
+    <ul id="taskList"></ul>
+  </div>
+
+</body>
+</html>
